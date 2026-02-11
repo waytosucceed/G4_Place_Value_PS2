@@ -1,0 +1,231 @@
+{
+  "heading": "G4_Comparing, Ordering, Descending And Ascending Order",
+  "topics": [
+    {
+        "heading": "Comparing, Ordering, Descending And Ascending Order",
+        "questions": [
+  {
+    "questionNo": 1,
+    "question": ["Jack sees two stone slabs with the numbers: <br>Which words complete the statement correctly?"],
+    "options": [
+      { "text": "is less than" },
+      { "text": "is greater than" },
+      { "text": "is equal to" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/17.png"
+  },
+  {
+    "questionNo": 2,
+    "question": ["Jack finds the numbers 42,011 and 42,019 glowing on two separate steps. <br>Which sign makes the statement true?"],
+    "options": [
+      { "text": ">" },
+      { "text": "<" },
+      { "text": "=" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/18.png"
+  },
+  {
+    "questionNo": 3,
+    "question": ["Jack reaches a new section of the bridge with numbers:<br>He claims that \">\" will make the statement true. Is his claim correct?"],
+    "options": [
+      { "text": "Yes, he is correct" },
+      { "text": "No, he is not correct" },
+      { "text": "The statement cannot be decided" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/19.png"
+  },
+  {
+    "questionNo": 4,
+    "question": ["Jack must answer which words make this statement true?<br>He selects \"is greater than.\" Is his claim correct?"],
+    "options": [
+      { "text": "Yes, he is correct" },
+      { "text": "No, he is not correct" },
+      { "text": "The statement cannot be decided" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/20.png"
+  },
+  {
+    "questionNo": 5,
+    "question": [" Jack must arrange the following numbers from smallest to largest to reveal the next safe step:<br><img width='50%' src='./assests/images/question/21.png'>"],
+    "options": [
+      { "text": "9,842; 8,129; 7,316; 12,453;" },
+      { "text": "8,129; 7,316; 12,453; 9,842;" },
+      { "text": "12,453; 9,842; 8,129; 7,316;" },
+      { "text": "7,316; 8,129; 9,842; 12,453;" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 6,
+    "question": ["Jack sees glowing numbers: He must arrange them from largest to smallest to reveal the final step.<br><img width='50%' src='./assests/images/question/22.png'>"],
+    "options": [
+      { "text": "52,194; 49,615; 45,731; 38,276" },
+      { "text": "49,615; 52,194; 45,731; 38,276" },
+      { "text": "38,276; 45,731; 49,615; 52,194" },
+      { "text": "52,194; 38,276; 49,615; 45,731" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 7,
+    "question": ["Jack needs your help in arranging the numbers from largest to smallest:<br><img width='50%' src='./assests/images/question/23.png'>"],
+    "options": [
+      { "text": "431,258; 485,421; 424,713; 417,892" },
+      { "text": "485,421; 431,258; 424,713; 417,892" },
+      { "text": "431,258; 424,713; 485,421; 417,892" },
+      { "text": "417,892; 424,713; 431,258; 485,421" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": ["Jack finds five magical digits inscribed on the bridge.<br>What is the smallest number he can form?"],
+    "options": [
+      { "text": "13749" },
+      { "text": "14397" },
+      { "text": "13479" },
+      { "text": "97431" }
+    ],
+    "answer": 2,
+    "image": "./assests/images/question/24.png"
+  },
+  {
+    "questionNo": 9,
+    "question": ["Jack finds a puzzle with digits: <br>What is the greatest number he can form?"],
+    "options": [
+      { "text": "86241" },
+      { "text": "86421" },
+      { "text": "84612" },
+      { "text": "86142" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/25.png"
+  },
+  {
+    "questionNo": 10,
+    "question": ["<div style='display:flex'><div style='width:50%'>Jack sees another puzzle with the digits:<br><img width='60%' src='./assests/images/question/26.png'></div><div style='width:50%'>Based on the puzzle, he made many claims<br>Claim A: The smallest number is 32578<br>Claim B: The greatest number is 78532</div></div>Which claim is right?"],
+    "options": [
+      { "text": "Claim A is right" },
+      { "text": "Claim B is right" },
+      { "text": "Both claims are right" },
+      { "text": "Neither claim is right" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 11,
+    "question": ["<div style='display:flex'><div style='width:50%'>Jack encounters another challenge. He has the digits:<br><img width='60%' src='./assests/images/question/27.png'></div><div style='width:50%'>Jack tries to decide what the smallest number he can form is. Different claims are made:<br>Claim A: The smallest number is 25846<br>Claim B: The smallest number is 24685</div></div>Which claim is right?"],
+    "options": [
+      { "text": "Claim A is right" },
+      { "text": "Claim B is right" },
+      { "text": "Both claims are right" },
+      { "text": "Neither claim is right" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 12,
+    "question": ["Jack sees two numbers written on the map: 8,506 and 8,560<br>Claim 1: 8,560 is greater because 560 is greater than 506.<br>Claim 2: 8,506 is greater because 506 comes before 560.<br>Which option is correct?"],
+    "options": [
+      { "text": "Only Claim 1" },
+      { "text": "Only Claim 2" },
+      { "text": "Both claims" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 13,
+    "question": ["Jack sees two numbers on the bridge: 4,683 and 4,638<br>Claim 1: 4,638 is greater because 4638 comes before 4,683<br>Claim 2: 4,683 is greater because the thousands and hundreds digits are the same, and the tens digit 8 is greater than 3.<br>Which option is correct?"],
+    "options": [
+      { "text": "Only Claim 1" },
+      { "text": "Only Claim 2" },
+      { "text": "Both claims" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 14,
+    "question": ["Jack needs to tell which number should not be placed in the box to keep the numbers in order from greatest to least?"],
+    "options": [
+      { "text": "5472" },
+      { "text": "6198" },
+      { "text": "7834" },
+      { "text": "5924" }
+    ],
+    "answer": 2,
+    "image": "./assests/images/question/32.png"
+  },
+  {
+    "questionNo": 15,
+    "question": ["In another puzzle, Jack needs to tell which number should be placed in the box to keep the numbers in order from least to greatest ?"],
+    "options": [
+      { "text": "4365" },
+      { "text": "5598" },
+      { "text": "5700" },
+      { "text": "5678" }
+    ],
+    "answer": 2,
+    "image": "./assests/images/question/33.png"
+  },
+  {
+    "questionNo": 16,
+    "question": ["Jack finds five digits carved on a stone slab: 6, 2, 9, 1, 4.<br>Each digit must be used only once.<br>The greatest number that can be formed is ______"],
+    "input": [""],
+    "answer": ["96,421"]
+  },
+  {
+    "questionNo": 17,
+    "question": ["A cracked stone tablet shows the digits 0, 5, 3, and 8.<br>Each digit must be used only once.<br>The smallest number that can be formed is ______"],
+    "input": [""],
+    "answer": ["3,058"]
+  },
+  {
+    "questionNo": 18,
+    "question": ["A stone tablet showed the number 72,418.<br>72,418 = ______+______+______+______+______<br>Write the full expanded form of this number."],
+    "input": ["","","","",""],
+    "answer": ["70,000","2,000","400","10","8"]
+  },
+  {
+    "questionNo": 19,
+    "question": ["A glowing vine displayed the number 46,309.<br>46,309 = ______+______+______+______+______<br>Write the full expanded form of this number."],
+    "input": ["","","","",""],
+    "answer": ["40,000","6,000","300","0","9"]
+  },
+  {
+    "questionNo": 20,
+    "question": ["Another puzzle showed:<br>______ = 3,000,000 + 200,000 + 40,000 + 9,000 + 500 + 6<br>Write the standard form."],
+    "input": [""],
+    "answer": ["3,249,506"]
+  },
+  {
+    "questionNo": 21,
+    "question": ["They found a carved rock with 674,521.<br>What is the expanded form of this number?"],
+    "options": [
+      { "text": "600,000 + 74,000 + 500 + 20 + 1" },
+      { "text": "600,000 + 70,000 + 4,000 + 520 + 1" },
+      { "text": "600,000 + 70,000 + 4,000 + 500 + 20 + 1" },
+      { "text": "600,000 + 70,000 + 4,000 + 50 + 21" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 22,
+    "question": ["As they crossed a rope bridge, a sign appeared with 3,214,657.<br>What’s the expanded form of this number? "],
+    "options": [
+      { "text": "3,000,000 + 100,000 + 20,000 + 4,000 + 500 + 60 + 7" },
+      { "text": "3,000,000 + 200,000 + 10,000 + 4,000 + 600 + 50 + 7" },
+      { "text": "3,000,000 + 200,000 + 10,000 + 4,000 + 500 + 60 + 7" },
+      { "text": "3,000,000 + 210,000 + 4,000 + 600 + 50 + 7" }
+    ],
+    "answer": 1
+  }
+]
+
+
+      }
+  ]
+}
